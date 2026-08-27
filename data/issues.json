@@ -1,0 +1,10 @@
+[
+    {
+        "issue_id": 300001,
+        "book_id": 100001,
+        "student_id": 200001,
+        "issue_date": "2026-08-27",
+        "return_date": null,
+        "status": "Issued"
+    }
+]

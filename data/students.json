@@ -1,0 +1,16 @@
+[
+    {
+        "student_id": 200001,
+        "student_name": "Alice",
+        "class": "10-A",
+        "email": "alice@example.com",
+        "mobile": "9876543210"
+    },
+    {
+        "student_id": 200002,
+        "student_name": "Abi",
+        "class": "12-A",
+        "email": "abi@example.com",
+        "mobile": "98765432101"
+    }
+]

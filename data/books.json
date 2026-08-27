@@ -1,0 +1,50 @@
+[
+    {
+        "book_id": "OL10694741A",
+        "author": "B. E. Twain",
+        "category": "Generic",
+        "book_name": "Lost Youth Ranch",
+        "quantity": 5,
+        "status": "Available"
+    },
+    {
+        "book_id": "OL7705674A",
+        "author": "Mr Samual Twain",
+        "category": "Psychology",
+        "book_name": "Thinking About the Conscience on Good and Evil",
+        "quantity": 5,
+        "status": "Available"
+    },
+    {
+        "book_id": "OL7750064A",
+        "author": "Twain M. Henry",
+        "category": "Generic",
+        "book_name": "Recipes and Memoirs of a Creole Cook",
+        "quantity": 5,
+        "status": "Available"
+    },
+    {
+        "book_id": "OL2936079A",
+        "author": "Mark Not Twain",
+        "category": "Generic",
+        "book_name": "Totally Outrageous Bumper-Snickers",
+        "quantity": 5,
+        "status": "Available"
+    },
+    {
+        "book_id": "OL3690656A",
+        "author": "J. J. Twain",
+        "category": "Religious",
+        "book_name": "Got God",
+        "quantity": 5,
+        "status": "Available"
+    },
+    {
+        "book_id": "OL6508316A",
+        "author": "Ernest Arlington Twain",
+        "category": "Generic",
+        "book_name": "Washertown, an American masterpiece!",
+        "quantity": 5,
+        "status": "Available"
+    }
+]
