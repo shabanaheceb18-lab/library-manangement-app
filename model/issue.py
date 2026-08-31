@@ -252,7 +252,7 @@ class IssueManager:
                 "Book database is not configured."
             )
 
-        books = self.bookDB.loadBook()
+        books = self.bookDB.load_books()
 
         book_id = self.normalize_id(
             book_id
@@ -263,7 +263,7 @@ class IssueManager:
                 book
                 for book in books
                 if self.normalize_id(
-                    book.get("key")
+                    book.get("book_id")
                 ) == book_id
             ),
             None
@@ -284,7 +284,7 @@ class IssueManager:
                 "Student database is not configured."
             )
 
-        students = self.studentDB.loadStudents()
+        students = self.studentDB.load_students()
 
         student_id = self.normalize_id(
             student_id
@@ -533,10 +533,8 @@ class IssueManager:
         # Save Books
         # -------------------------------------------------
 
-        books = self.bookDB.loadBook()
-
-        self.bookDB.saveBook(
-            books
+        self.bookDB.save_books(
+            self.bookDB.load_books()
         )
 
         return True
@@ -657,10 +655,8 @@ class IssueManager:
         # Save Book
         # -------------------------------------------------
 
-        books = self.bookDB.loadBook()
-
-        self.bookDB.saveBook(
-            books
+        self.bookDB.save_books(
+            self.bookDB.load_books()
         )
 
         return True

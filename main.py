@@ -8,7 +8,5 @@ app = FastAPI(
     version="1.0.0"
 )
 
-app.include_router(
-    book_router
-)
+app.include_router(book_router)
 app.include_router(student_router)

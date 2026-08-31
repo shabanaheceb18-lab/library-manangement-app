@@ -6,5 +6,13 @@
         "issue_date": "2026-08-27",
         "return_date": null,
         "status": "Issued"
+    },
+    {
+        "issue_id": 300002,
+        "book_id": "100002",
+        "student_id": "200004",
+        "issue_date": "2026-08-31",
+        "return_date": "2026-08-31",
+        "status": "Returned"
     }
 ]

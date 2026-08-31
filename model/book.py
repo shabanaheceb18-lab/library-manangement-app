@@ -396,9 +396,7 @@ class ManageBook:
         )
 
         if len(updated_books) == len(books):
-
             return False
 
         self.save_books(updated_books)
-
         return True

@@ -66,3 +66,30 @@ def create_student(
     return {
         "message": "Student added successfully."
     }
+    
+@router.put("/{student_id}")
+def update_student(student_id: int, student: StudentRequest):
+    result = student_db.update_student(
+        student_id,
+        student.student_name,
+        student.student_class,
+        student.email,
+        student.mobile
+    )
+
+    if not result:
+        raise HTTPException(status_code=404, detail="Student not found.")
+
+    return {
+        "message": "Student details updated successfully."
+    }
+    
+@router.delete("/{student_id}")
+def delete_student(student_id: int):
+    result = student_db.delete_student(student_id)
+    if not result:
+        raise HTTPException(status_code=404, detail="Student not found.")
+
+    return {
+        "message": "Student records deleted successfully."
+    }

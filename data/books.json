@@ -32,19 +32,19 @@
         "status": "Available"
     },
     {
-        "book_id": "OL3690656A",
-        "author": "J. J. Twain",
-        "category": "Religious",
-        "book_name": "Got God",
-        "quantity": 5,
+        "book_id": 100001,
+        "book_name": "wind mill",
+        "author": "robert",
+        "category": "fantacy",
+        "quantity": 1,
         "status": "Available"
     },
     {
-        "book_id": "OL6508316A",
-        "author": "Ernest Arlington Twain",
-        "category": "Generic",
-        "book_name": "Washertown, an American masterpiece!",
-        "quantity": 5,
+        "book_id": 100002,
+        "book_name": "wind mill p-2",
+        "author": "robert",
+        "category": "fantacy",
+        "quantity": 2,
         "status": "Available"
     }
 ]

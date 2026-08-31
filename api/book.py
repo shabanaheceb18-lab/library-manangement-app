@@ -79,7 +79,7 @@ def create_book(
 
 @router.put("/{book_id}")
 def update_book(
-    book_id: int,
+    book_id: str,
     book: BookRequest
 ):
 
@@ -112,7 +112,7 @@ def search_books(search: str = ""):
 
 @router.delete("/{book_id}")
 def delete_book(
-    book_id: int
+    book_id: str
 ):
 
     result = book_db.delete_book(

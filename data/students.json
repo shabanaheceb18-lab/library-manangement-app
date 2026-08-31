@@ -12,5 +12,13 @@
         "class": "12-A",
         "email": "abi@example.com",
         "mobile": "98765432101"
+    },
+    {
+        "student_id": 200004,
+        "student_name": "femina",
+        "class": "12 a",
+        "email": "test-femi@gmail.com",
+        "mobile": "9876543212",
+        "student_class": "12 A"
     }
 ]
